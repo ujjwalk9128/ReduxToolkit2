@@ -1,0 +1,25 @@
+import { View, Text, StyleSheet } from 'react-native'
+import React from 'react'
+
+const Header = () => {
+  return (
+    <View style={styles.container}>
+      <Text style={styles.textHeader}>Redux Thunk</Text>
+    </View>
+  );
+};
+
+const styles = StyleSheet.create({
+  container: {
+    height: 60,
+    backgroundColor: 'black',
+    justifyContent: 'center',
+    paddingHorizontal: 12,
+  },
+  textHeader: {
+     fontSize: 24,
+    textAlign: 'center',
+    color: 'white',
+  }
+})
+export default Header;
